@@ -6,6 +6,13 @@
 - KSA Red Sea Satellite Map: https://nahl-first-drink.vercel.app/twin?tab=map
 - Technical Competition Report: https://nahl-first-drink.vercel.app/report
 
+**Team NAHL:**
+- Mohammed Guail (`S24108974`)
+- Rami Alazar (`S24109422`)
+- Rawad Osabi (`S24109230`)
+- Abdulrahman Al Shalhoub (`S24109270`)
+- Ali Ahmed (`S24109004`)
+
 NAHL is a digital twin and Model-Predictive Control (MPC) platform for cooling AI data centers with deep Red Sea seawater before that same water enters a reverse osmosis (RO) desalination plant.
 
 In Arabic, *Nahl* means "the first drink." Deep seawater (~21 C from below 200 m) cools 100 MW of direct-to-chip AI racks through onshore Grade-2 titanium heat exchangers without chillers or cooling towers. The warmed seawater (~29 C) then feeds into an adjacent RO plant to produce drinking water (~90,000 m3/day, serving roughly 250,000 people), while brine returns through the plant's existing outfall.

@@ -307,6 +307,24 @@ export default function LandingPage() {
           </div>
         </section>
       </main>
+
+      <footer className="border-t border-[var(--hairline)] bg-[var(--bg-surface)]">
+        <div className="mx-auto max-w-[1280px] px-6 py-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-xs text-[var(--ink-secondary)]">
+          <div>
+            <span className="font-semibold text-[var(--ink-primary)]">
+              Team NAHL (نَهَل)
+            </span>{" "}
+            · Red Sea AI Cooling &amp; Desalination Digital Twin
+          </div>
+          <div className="flex flex-wrap gap-x-4 gap-y-1">
+            <span>Mohammed Guail (S24108974)</span>
+            <span>Rami Alazar (S24109422)</span>
+            <span>Rawad Osabi (S24109230)</span>
+            <span>Abdulrahman Al Shalhoub (S24109270)</span>
+            <span>Ali Ahmed (S24109004)</span>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

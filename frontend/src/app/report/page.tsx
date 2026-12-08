@@ -100,6 +100,25 @@ export default function TechnicalReportPage() {
               desalination plants to become drinking water, governed by a 6-hour
               receding-horizon SciPy SLSQP Model-Predictive Control co-pilot.
             </p>
+            <div className="pt-3 border-t border-[var(--hairline)] flex flex-wrap gap-2 text-xs text-[var(--ink-secondary)]">
+              <span className="font-semibold text-[var(--ink-primary)] mr-1">
+                Team NAHL:
+              </span>
+              {[
+                "Mohammed Guail (S24108974)",
+                "Rami Alazar (S24109422)",
+                "Rawad Osabi (S24109230)",
+                "Abdulrahman Al Shalhoub (S24109270)",
+                "Ali Ahmed (S24109004)",
+              ].map((member) => (
+                <span
+                  key={member}
+                  className="rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 font-medium text-[var(--ink-primary)]"
+                >
+                  {member}
+                </span>
+              ))}
+            </div>
           </div>
 
           {/* 1. Executive Summary */}
